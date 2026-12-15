@@ -1,2 +1,3 @@
 import { order } from "../domain/order.js";
-export const getOrder = () => order;
+import { save } from "../db/store.js";
+export const getOrder = () => save() ?? order;
